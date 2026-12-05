@@ -1,0 +1,16 @@
+MAN OF FAJR — সহজে APK তৈরি
+
+১) ZIP Extract করুন।
+২) https://github.com এ লগইন করে New repository তৈরি করুন। নাম দিন man-of-fajr-android। Private রাখুন।
+৩) Extract করা man-of-fajr-android ফোল্ডারের ভেতরের সব ফাইল GitHub repository-তে Upload files দিয়ে আপলোড করুন। .github ফোল্ডারটিও যেন আপলোড হয়।
+৪) Firebase Console থেকে Android app com.manoffajr.app যোগ করে আসল google-services.json ডাউনলোড করুন।
+৫) GitHub repository-তে app ফোল্ডার খুলে Add file > Upload files দিয়ে google-services.json আপলোড করুন। ফাইলের সঠিক অবস্থান হবে app/google-services.json।
+৬) GitHub-এর Actions ট্যাবে যান। “Build MAN OF FAJR APK” workflow খুলুন। Run workflow চাপুন।
+৭) Build সফল হলে workflow run খুলুন। নিচে Artifacts থেকে MAN-OF-FAJR-APK ডাউনলোড করুন। ZIP Extract করলে app-debug.apk পাবেন।
+৮) APK Android ফোনে পাঠিয়ে ইনস্টল করুন।
+
+গুরুত্বপূর্ণ:
+- Firebase-এর আসল google-services.json ছাড়া এই workflow APK বানাবে না।
+- APK build সফল হওয়া মানেই Firebase-এর Authentication, Firestore, Admin বা push notification সম্পূর্ণ কনফিগার হয়ে গেছে—এমন নয়। Firebase Console-এ Authentication (Email/Password), Firestore এবং Cloud Functions আলাদাভাবে সেটআপ ও deploy করতে হবে।
+- এই workflow শুধু Debug APK তৈরি করে; Play Store release signing করে না।
+- GitHub password বা OTP কাউকে দেবেন না।
